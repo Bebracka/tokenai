@@ -1,2 +1,2 @@
 # Project status
-Implemented shared services for BYOK, agent ownership and plan limits, contextual chat with teaching and knowledge retrieval, publication moderation, and personal API tokens. Provider calls are tool-free. Telegram and HTTP entrypoints and release verification follow in the next commit.
+Telegram menus and HTTP API now expose the implemented workflows. Production configuration and final test suite follow; not deployed. No payments, host tools, or platform-owned credentials.
